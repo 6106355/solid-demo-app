@@ -64,6 +64,7 @@ const FireboltPage = lazy(() => import("./pages/Firebolt"));
 const LoginPage = lazy(() => import("./pages/Login"));
 const VirtualPage = lazy(() => import("./pages/Virtual"));
 const TagsPage = lazy(() => import("./pages/Tags"));
+const VirtualGridsWithinScrollablePage = lazy(() => import("./pages/VirtualGridsWithinScrollable"));
 
 let numImageWorkers = 4;
 const urlParams = new URLSearchParams(window.location.search);
@@ -188,6 +189,7 @@ render(() => (
         <Route path="buttonsmaterial" component={ButtonsMaterialPage} />
         <Route path="entity/people/:id" component={People} />
         <Route path="entity/:type/:id" component={Entity} preload={entityPreload} />
+        <Route path={"virtualgridswithinscrollable"} component={VirtualGridsWithinScrollablePage} />
         <Route path="*all" component={NotFound} />
       </Route>
       <Route path="player">

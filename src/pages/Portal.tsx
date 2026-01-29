@@ -59,6 +59,7 @@ const Portal = (props) => {
     { title: "Keep Alive", id: "keepalive", description: "Reuse component between layouts" },
     { title: "Suspense", id: "suspense", description: "Using Suspense to load data" },
     { title: "Tags", id: "tags", description: "Tags Page" },
+    { title: "Virtual grids within scrollable", id: "virtualgridswithinscrollable", description: "Virtual grids within scrollable example" },
   ];
 
   function DemoTile(props) {

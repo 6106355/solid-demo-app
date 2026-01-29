@@ -5,6 +5,8 @@ let cache = new Map();
 
 export default function (filter: string) {
   return (pageIndex: number): Promise<any> => {
+    if (pageIndex === 3) return new Promise(() => []);
+
     const url = `/trending/${filter}/week?page=${pageIndex}`;
     if (cache.has(url)) {
       return cache.get(url);

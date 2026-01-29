@@ -50,7 +50,7 @@ export default {
   } satisfies IntrinsicTextNodeStyleProps,
   itemsContainer: {
     width: theme.layout.screenW,
-    height: 800,
+    // height: 800,
     y: 560,
     x: 0,
     zIndex: 2
